@@ -1,0 +1,417 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+  background:#ffffff;
+  font-family:'Roboto', Arial, sans-serif;
+  color:#111111;
+}
+
+
+.header-wiki{
+  background-color:#E9E6FA;
+  padding:35px 80px 18px;
+}
+
+.header-superior{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:60px;
+}
+
+.titulo-wiki h1{
+  font-family:'Poppins', Arial, sans-serif;
+  font-size:58px;
+  font-weight:700;
+  margin:0;
+  line-height:1;
+}
+
+.titulo-wiki h1 span{
+  color:#6C4DD3;
+}
+
+.titulo-wiki p{
+  font-size:16px;
+  font-weight:700;
+  margin-top:12px;
+}
+
+.busqueda-usuario{
+  display:flex;
+  align-items:center;
+  gap:35px;
+}
+
+.barra-busqueda{
+  width:650px;
+  height:64px;
+  background:#ffffff;
+  border-radius:8px;
+  display:flex;
+  align-items:center;
+  gap:16px;
+  padding:0 24px;
+}
+
+.barra-busqueda img{
+  width:28px;
+}
+
+.barra-busqueda input{
+  width:100%;
+  border:none;
+  outline:none;
+  font-size:16px;
+  font-weight:700;
+}
+
+.icono-usuario{
+  width:58px;
+  height:58px;
+}
+
+.menu-temas{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:8px;
+  flex-wrap:wrap;
+  margin-top:28px;
+}
+
+.menu-item{
+  display:inline-flex;
+  align-items:center;
+  gap:5px;
+  padding:8px 14px;
+  border:1.5px solid #111111;
+  border-radius:999px;
+  font-family:'Poppins', Arial, sans-serif;
+  font-size:11px;
+  font-weight:600;
+  color:#111111;
+  text-decoration:none;
+  transition:all 0.25s ease;
+}
+
+.menu-item img{
+  width:15px;
+  height:15px;
+}
+
+.menu-item:hover{
+  background:#ffffff;
+  color:#6C4DD3;
+  border-color:#6C4DD3;
+  transform:translateY(-2px);
+}
+
+.menu-item.activo{
+  color:#6C4DD3;
+  background:#F7F4FF;
+  border-color:#D9D9E3;
+}
+
+/* CONTENIDO */
+
+.contenedor{
+  width:90%;
+  margin:auto;
+  padding:50px 0;
+}
+
+.hero h1{
+  font-family:'Poppins', sans-serif;
+  font-size:48px;
+  margin-bottom:20px;
+}
+
+.hero p{
+  font-size:18px;
+  line-height:1.8;
+  max-width:900px;
+}
+
+.tarjetas{
+  margin-top:40px;
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:20px;
+}
+
+.card{
+  background:#ffffff;
+  border:1px solid #D9D9E3;
+  padding:25px;
+  border-radius:15px;
+  box-shadow:0 4px 16px rgba(0,0,0,0.08);
+}
+
+.card h3{
+  font-family:'Poppins', sans-serif;
+  margin-bottom:10px;
+}
+
+.contenido,
+.ejemplos,
+.multimedia{
+  margin-top:50px;
+}
+
+.contenido h2,
+.ejemplos h2,
+.multimedia h2,
+.conclusion h2{
+  font-family:'Poppins', sans-serif;
+  margin-bottom:20px;
+}
+
+.contenido p{
+  line-height:1.8;
+}
+
+.ejemplo-card{
+  background:#ffffff;
+  border:1px solid #D9D9E3;
+  border-left:6px solid #6C4DD3;
+  padding:20px;
+  margin-bottom:15px;
+  border-radius:12px;
+}
+
+.ejemplo-card h3{
+  font-family:'Poppins', sans-serif;
+  margin-bottom:10px;
+}
+
+.ejemplo-card p{
+  line-height:1.7;
+}
+
+.galeria{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  gap:20px;
+}
+
+.recurso{
+  background:#f5f5f5;
+  padding:25px;
+  border-radius:15px;
+  text-align:center;
+}
+
+.recurso img{
+  width:100%;
+  max-height:220px;
+  object-fit:contain;
+  margin-bottom:15px;
+}
+
+.video{
+  margin-top:30px;
+  text-align:center;
+}
+
+.video iframe{
+  width:100%;
+  max-width:800px;
+  height:450px;
+  border:none;
+  border-radius:15px;
+}
+
+.video a{
+  color:#6C4DD3;
+  font-weight:bold;
+}
+
+.conclusion{
+  margin-top:50px;
+  background:#E9E6FA;
+  padding:30px;
+  border-radius:18px;
+}
+
+.conclusion p{
+  line-height:1.8;
+}
+
+/* BOTÓN ARRIBA */
+
+.btn-arriba{
+  position:fixed;
+  right:24px;
+  bottom:150px;
+  width:48px;
+  height:48px;
+  border:none;
+  border-radius:50%;
+  background:#6C4DD3;
+  color:#ffffff;
+  font-size:24px;
+  cursor:pointer;
+  opacity:0;
+  visibility:hidden;
+  transition:0.3s ease;
+}
+
+.btn-arriba.visible{
+  opacity:1;
+  visibility:visible;
+}
+
+/* FOOTER NUEVO */
+
+.footer-wiki{
+  background:#F1EEFF;
+  padding:36px 120px;
+  display:grid;
+  grid-template-columns:1.5fr 1fr 1fr 1.2fr;
+  align-items:center;
+  gap:40px;
+  border-top:1px solid #D9D9E3;
+}
+
+.footer-logo{
+  display:flex;
+  align-items:center;
+  gap:14px;
+}
+
+.footer-logo img{
+  width:54px;
+  height:54px;
+}
+
+.footer-logo h2{
+  font-family:'Poppins', Arial, sans-serif;
+  font-size:26px;
+  margin:0;
+}
+
+.footer-logo h2 span{
+  color:#6C4DD3;
+}
+
+.footer-links{
+  display:flex;
+  flex-direction:column;
+  gap:8px;
+}
+
+.footer-links a{
+  color:#111111;
+  text-decoration:none;
+  font-size:14px;
+}
+
+.footer-links a:hover{
+  color:#6C4DD3;
+}
+
+.footer-social{
+  display:flex;
+  justify-content:flex-end;
+  gap:28px;
+}
+
+.footer-social a{
+  width:54px;
+  height:54px;
+  background:#000000;
+  border-radius:50%;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+
+.footer-social img{
+  width:26px;
+  height:26px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:1024px){
+  .header-wiki{
+    padding:30px 40px 18px;
+  }
+
+  .header-superior{
+    flex-direction:column;
+    align-items:flex-start;
+    gap:24px;
+  }
+
+  .busqueda-usuario{
+    width:100%;
+  }
+
+  .barra-busqueda{
+    width:100%;
+  }
+
+  .footer-wiki{
+    grid-template-columns:1fr 1fr;
+    padding:36px 40px;
+  }
+
+  .footer-social{
+    justify-content:flex-start;
+  }
+}
+
+@media(max-width:700px){
+  .header-wiki{
+    padding:28px 24px 16px;
+  }
+
+  .titulo-wiki h1{
+    font-size:42px;
+  }
+
+  .busqueda-usuario{
+    gap:16px;
+  }
+
+  .icono-usuario{
+    width:42px;
+    height:42px;
+  }
+
+  .menu-temas{
+    justify-content:flex-start;
+  }
+
+  .hero h1{
+    font-size:36px;
+  }
+
+  .hero p{
+    font-size:16px;
+  }
+
+  .video iframe{
+    height:250px;
+  }
+
+  .footer-wiki{
+    grid-template-columns:1fr;
+    padding:30px 24px;
+  }
+
+  .footer-social{
+    justify-content:flex-start;
+    gap:16px;
+  }
+}
